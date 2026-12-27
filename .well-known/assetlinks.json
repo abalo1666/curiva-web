@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "es.curiva.app",
+      "sha256_cert_fingerprints": [
+        "46:0A:75:ED:43:9F:67:FF:CA:4A:76:39:FA:C5:7D:E9:2E:FC:51:4F:36:30:FB:A7:DB:7B:45:F5:C6:3E:51:34",
+        "7A:FF:0E:CB:24:23:DD:B6:FD:05:A6:CD:10:10:74:7D:95:E8:EB:12:69:E2:04:50:71:49:6B:30:B9:A2:26:6F"
+      ]
+    }
+  }
+]
