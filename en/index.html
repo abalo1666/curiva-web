@@ -31,6 +31,12 @@ a { color:var(--wood); }
 footer { border-top:1px solid var(--line); max-width:44rem; margin:0 auto;
   padding:1.25rem; font-size:.95rem; color:var(--soft); }
 footer a { margin-right:1.25rem; }
+/* Google's English image has clear space at its sides and the Spanish one has
+   none: sized so that both badges look the same and line up with the text. */
+.play { display:inline-block; }
+.play img { display:block; width:218px; height:auto; }
+.play img[src$="-en.png"] { width:250px; margin-left:-16px; }
+.mark { font-size:.85rem; color:var(--soft); }
 </style>
 </head>
 <body>
@@ -38,7 +44,7 @@ footer a { margin-right:1.25rem; }
 <header><img src="/icon.svg" alt=""><a href="/en/">Curiva</a>
 <a class="lang" href="/">Español</a></header>
 <main>
-<h1>Curiva, your collections on shelves</h1><p class="lead">Arrange your books, comics, films, games and figures on drawn shelves, the way you have them at home.</p><div class="shelf"></div><ul><li>Scan the barcode or search by title and Curiva brings the cover.</li><li>Put each thing on its shelf, at its real size.</li><li>Works without an account. With one, you have it on all your phones.</li><li>Share a library or a single shelf with your friends.</li><li>No ads and no tracking. Your collection is yours.</li></ul><p><strong>Coming soon to Google Play.</strong></p>
+<h1>Curiva, your collections on shelves</h1><p class="lead">Arrange your books, comics, films, games and figures on drawn shelves, the way you have them at home.</p><div class="shelf"></div><ul><li>Scan the barcode or search by title and Curiva brings the cover.</li><li>Put each thing on its shelf, at its real size.</li><li>Works without an account. With one, you have it on all your phones.</li><li>Share a library or a single shelf with your friends.</li><li>No ads and no tracking. Your collection is yours.</li></ul><p><a class="play" href="https://play.google.com/store/apps/details?id=es.curiva.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="646" height="250"></a></p><p class="mark">Google Play and the Google Play logo are trademarks of Google LLC.</p>
 </main>
 <footer><a href="/en/privacy/">Privacy</a><a href="/en/terms/">Terms</a><a href="/en/delete-account/">Delete your account</a><br>© Curiva</footer>
 </body>

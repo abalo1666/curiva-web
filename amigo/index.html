@@ -31,6 +31,12 @@ a { color:var(--wood); }
 footer { border-top:1px solid var(--line); max-width:44rem; margin:0 auto;
   padding:1.25rem; font-size:.95rem; color:var(--soft); }
 footer a { margin-right:1.25rem; }
+/* Google's English image has clear space at its sides and the Spanish one has
+   none: sized so that both badges look the same and line up with the text. */
+.play { display:inline-block; }
+.play img { display:block; width:218px; height:auto; }
+.play img[src$="-en.png"] { width:250px; margin-left:-16px; }
+.mark { font-size:.85rem; color:var(--soft); }
 </style>
 </head>
 <body>
@@ -38,7 +44,7 @@ footer a { margin-right:1.25rem; }
 <header><img src="/icon.svg" alt=""><a href="/">Curiva</a>
 <a class="lang" href="/en/">English</a></header>
 <main>
-<h1>Te han invitado a Curiva</h1><p class="lead">Instala Curiva desde Google Play. Al abrirla y entrar con tu cuenta, te propondrá ser amigo de quien te ha invitado. El enlace es para una sola persona y vale 24 horas. También puedes escribir este código en Amigos:</p><p><strong id="code" style="font-size:1.6rem;letter-spacing:.1em"></strong></p><p><a class="play" href="https://play.google.com/store/apps/details?id=es.curiva.app">Curiva en Google Play</a></p><div class="shelf"></div><h2>You have been invited to Curiva</h2><p>Install Curiva from Google Play. When you open it and sign in, it will offer to make you friends with who invited you. The link is for one person and lasts 24 hours. You can also type this code in Friends:</p><p><strong id="code-en" style="font-size:1.6rem;letter-spacing:.1em"></strong></p><p><a class="play" href="https://play.google.com/store/apps/details?id=es.curiva.app">Curiva on Google Play</a></p><script>(function(){var c=(location.hash||"").slice(1).trim().toUpperCase();var ok=/^[A-HJ-NP-Z2-9]{10}$/.test(c);document.getElementById("code").textContent=ok?c:"—";document.getElementById("code-en").textContent=ok?c:"—";if(!ok)return;var store="https://play.google.com/store/apps/details?id=es.curiva.app&referrer="+encodeURIComponent("invite="+c);var links=document.querySelectorAll("a.play");for(var i=0;i<links.length;i++)links[i].href=store;if(/Android/i.test(navigator.userAgent))location.replace(store);})();</script>
+<h1>Te han invitado a Curiva</h1><p class="lead">Instala Curiva desde Google Play. Al abrirla y entrar con tu cuenta, te propondrá ser amigo de quien te ha invitado. El enlace es para una sola persona y vale 24 horas. También puedes escribir este código en Amigos:</p><p><strong id="code" style="font-size:1.6rem;letter-spacing:.1em"></strong></p><p><a class="play" href="https://play.google.com/store/apps/details?id=es.curiva.app"><img src="/badges/google-play-es.png" alt="Disponible en Google Play" width="646" height="250"></a></p><div class="shelf"></div><h2>You have been invited to Curiva</h2><p>Install Curiva from Google Play. When you open it and sign in, it will offer to make you friends with who invited you. The link is for one person and lasts 24 hours. You can also type this code in Friends:</p><p><strong id="code-en" style="font-size:1.6rem;letter-spacing:.1em"></strong></p><p><a class="play" href="https://play.google.com/store/apps/details?id=es.curiva.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="646" height="250"></a></p><p class="mark">Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.<br>Google Play and the Google Play logo are trademarks of Google LLC.</p><script>(function(){var c=(location.hash||"").slice(1).trim().toUpperCase();var ok=/^[A-HJ-NP-Z2-9]{10}$/.test(c);document.getElementById("code").textContent=ok?c:"—";document.getElementById("code-en").textContent=ok?c:"—";if(!ok)return;var store="https://play.google.com/store/apps/details?id=es.curiva.app&referrer="+encodeURIComponent("invite="+c);var links=document.querySelectorAll("a.play");for(var i=0;i<links.length;i++)links[i].href=store;if(/Android/i.test(navigator.userAgent))location.replace(store);})();</script>
 </main>
 <footer><a href="/privacidad/">Privacidad</a><a href="/terminos/">Condiciones</a><a href="/borrar-cuenta/">Borrar tu cuenta</a><br>© Curiva</footer>
 </body>

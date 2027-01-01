@@ -31,6 +31,12 @@ a { color:var(--wood); }
 footer { border-top:1px solid var(--line); max-width:44rem; margin:0 auto;
   padding:1.25rem; font-size:.95rem; color:var(--soft); }
 footer a { margin-right:1.25rem; }
+/* Google's English image has clear space at its sides and the Spanish one has
+   none: sized so that both badges look the same and line up with the text. */
+.play { display:inline-block; }
+.play img { display:block; width:218px; height:auto; }
+.play img[src$="-en.png"] { width:250px; margin-left:-16px; }
+.mark { font-size:.85rem; color:var(--soft); }
 </style>
 </head>
 <body>
@@ -38,7 +44,7 @@ footer a { margin-right:1.25rem; }
 <header><img src="/icon.svg" alt=""><a href="/">Curiva</a>
 <a class="lang" href="/en/">English</a></header>
 <main>
-<h1>Curiva, tus colecciones en estanterías</h1><p class="lead">Ordena tus libros, cómics, películas, juegos y figuras en estanterías dibujadas, como las tienes en casa.</p><div class="shelf"></div><ul><li>Escanea el código de barras o busca por título y Curiva trae la portada.</li><li>Coloca cada cosa en su estantería, con su tamaño real.</li><li>Funciona sin cuenta. Con cuenta, la tienes en todos tus móviles.</li><li>Comparte una biblioteca o una sola estantería con tus amigos.</li><li>Sin publicidad y sin seguimiento. Tu colección es tuya.</li></ul><p><strong>Muy pronto en Google Play.</strong></p>
+<h1>Curiva, tus colecciones en estanterías</h1><p class="lead">Ordena tus libros, cómics, películas, juegos y figuras en estanterías dibujadas, como las tienes en casa.</p><div class="shelf"></div><ul><li>Escanea el código de barras o busca por título y Curiva trae la portada.</li><li>Coloca cada cosa en su estantería, con su tamaño real.</li><li>Funciona sin cuenta. Con cuenta, la tienes en todos tus móviles.</li><li>Comparte una biblioteca o una sola estantería con tus amigos.</li><li>Sin publicidad y sin seguimiento. Tu colección es tuya.</li></ul><p><a class="play" href="https://play.google.com/store/apps/details?id=es.curiva.app"><img src="/badges/google-play-es.png" alt="Disponible en Google Play" width="646" height="250"></a></p><p class="mark">Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.</p>
 </main>
 <footer><a href="/privacidad/">Privacidad</a><a href="/terminos/">Condiciones</a><a href="/borrar-cuenta/">Borrar tu cuenta</a><br>© Curiva</footer>
 </body>

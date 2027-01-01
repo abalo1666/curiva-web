@@ -31,6 +31,12 @@ a { color:var(--wood); }
 footer { border-top:1px solid var(--line); max-width:44rem; margin:0 auto;
   padding:1.25rem; font-size:.95rem; color:var(--soft); }
 footer a { margin-right:1.25rem; }
+/* Google's English image has clear space at its sides and the Spanish one has
+   none: sized so that both badges look the same and line up with the text. */
+.play { display:inline-block; }
+.play img { display:block; width:218px; height:auto; }
+.play img[src$="-en.png"] { width:250px; margin-left:-16px; }
+.mark { font-size:.85rem; color:var(--soft); }
 </style>
 </head>
 <body>
